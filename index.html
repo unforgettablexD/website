@@ -3,328 +3,201 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Arnav Kumar - USC AI graduate preparing for Fall 2027 PhD applications with research in reinforcement learning, stochastic control, and empirical market systems." />
-  <title>Arnav Kumar | Research</title>
+  <meta name="description" content="Arnav Kumar builds AI-powered internal tools, agents, automations, and applied AI systems across product engineering, research, and rapid prototyping." />
+  <meta property="og:title" content="Arnav Kumar | AI Product Engineer" />
+  <meta property="og:description" content="Portfolio of AI product engineering, internal tools, agentic systems, applied AI platforms, and research." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/me-image.png" />
+  <title>Arnav Kumar | AI Product Engineer</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <div class="ambient ambient-left"></div>
-  <div class="ambient ambient-right"></div>
+<body data-page="home">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">AK</span>
+        <span>
+          <strong>Arnav Kumar</strong>
+          <small>AI Product Engineer</small>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="research.html">Research</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
 
-  <header class="topbar">
-    <div class="brand">
-      <span class="brand-mark">AK</span>
+    <main>
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <p class="kicker">AI Product Engineer</p>
+          <h1>Building internal tools, agents, automations, and applied AI systems.</h1>
+          <p class="lede">
+            I build practical AI-powered software for real workflows, from dashboards and backend APIs to agentic systems,
+            retrieval pipelines, voice prototypes, and internal tooling. My work sits at the intersection of engineering,
+            product thinking, fast prototyping, and research rigor.
+          </p>
+          <div class="button-row">
+            <a class="button primary" href="projects.html">View Projects</a>
+            <a class="button secondary" href="resume.html">View Resume</a>
+            <a class="button tertiary" href="contact.html">Contact</a>
+          </div>
+          <ul class="hero-points">
+            <li>AI-powered internal tools</li>
+            <li>Agentic workflows and LLM systems</li>
+            <li>Voice and call-center AI prototypes</li>
+            <li>Screen-aware UI agents</li>
+          </ul>
+        </div>
+        <div class="hero-media reveal">
+          <div class="portrait-card">
+            <img src="assets/me-image.png" alt="Portrait of Arnav Kumar" class="portrait" />
+          </div>
+          <div class="mini-panel">
+            <div>
+              <span>Focus</span>
+              <strong>Applied AI systems</strong>
+            </div>
+            <div>
+              <span>Blend</span>
+              <strong>Industry + research</strong>
+            </div>
+            <div>
+              <span>Mode</span>
+              <strong>Builder with product sense</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="section-label">What I build</p>
+          <h2>Software for real workflows, not just demos.</h2>
+        </div>
+        <div class="grid grid-3">
+          <article class="card capability-card">
+            <h3>Internal AI tools</h3>
+            <p>Operational dashboards, workflow interfaces, and assistive systems designed for people doing real work.</p>
+          </article>
+          <article class="card capability-card">
+            <h3>Agentic platforms</h3>
+            <p>LLM reasoning, tool execution, routing, state management, review loops, and observability.</p>
+          </article>
+          <article class="card capability-card">
+            <h3>Voice prototypes</h3>
+            <p>Speech recognition, turn-taking, response orchestration, and customer-support workflow experiments.</p>
+          </article>
+          <article class="card capability-card">
+            <h3>Screen-aware agents</h3>
+            <p>UI-state interpretation, controlled actions, and prototype validation for assistive task completion.</p>
+          </article>
+          <article class="card capability-card">
+            <h3>RAG and retrieval systems</h3>
+            <p>Retrieval workflows, evaluation loops, source grounding, and quality-control infrastructure.</p>
+          </article>
+          <article class="card capability-card">
+            <h3>Research-backed builds</h3>
+            <p>Empirical backtests, ML prototypes, and working papers that keep product work grounded in careful evaluation.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="section-label">Selected projects</p>
+            <h2>Work a recruiter can understand quickly.</h2>
+          </div>
+          <a class="text-link" href="projects.html">See all projects</a>
+        </div>
+        <div class="grid grid-2">
+          <a class="card project-card" href="project-respondr.html">
+            <p class="meta">Production platform</p>
+            <h3>Agentic AI Support Platform</h3>
+            <p>Built and owned a production support automation platform spanning LLM reasoning, workflow state, APIs, review loops, and observability.</p>
+          </a>
+          <a class="card project-card" href="project-planetart-voice.html">
+            <p class="meta">PlanetArt</p>
+            <h3>AI Voice Call Center Prototype</h3>
+            <p>Contributed to a voice-to-voice prototype combining speech recognition, AWS audio handling, LLM responses, and low-latency turn taking.</p>
+          </a>
+          <a class="card project-card" href="project-ai-ops-workbench.html">
+            <p class="meta">Sanitized case study</p>
+            <h3>AI Operations Workbench Demo</h3>
+            <p>A full-stack internal-tools style workbench for monitoring, scanning, journaling, alerts, and operator workflows.</p>
+          </a>
+          <a class="card project-card" href="project-market-news-hub.html">
+            <p class="meta">Sanitized case study</p>
+            <h3>Market News Hub Demo</h3>
+            <p>A centralized ingestion and enrichment layer for normalized events, filings, source health, and downstream delivery.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="section-label">Research</p>
+            <h2>Research is part of the story, not the whole story.</h2>
+          </div>
+          <a class="text-link" href="research.html">View research</a>
+        </div>
+        <div class="two-column">
+          <div class="copy-block">
+            <p>
+              My research interests include reinforcement learning, stochastic systems, market decision systems, and how constraints
+              change what a model can actually do in practice. That perspective shapes how I approach engineering work too.
+            </p>
+            <p>
+              I use research when it makes product systems more credible, measurable, and robust rather than treating it as separate
+              from building.
+            </p>
+          </div>
+          <div class="stack">
+            <article class="card">
+              <p class="meta">SSRN</p>
+              <h3>PPO for Intraday Trading of NIFTY Index Call Options</h3>
+              <p>Deep reinforcement learning study focused on intraday options decision-making.</p>
+            </article>
+            <article class="card">
+              <p class="meta">SSRN</p>
+              <h3>Cross-Sectional Momentum in Indian Equities</h3>
+              <p>Reproducible empirical evaluation of momentum on the Nifty 50 universe.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cta reveal">
+        <div>
+          <p class="section-label">Next step</p>
+          <h2>If you are hiring for applied AI, internal tools, or product-minded engineering, this is the work I want to keep doing.</h2>
+        </div>
+        <div class="button-row">
+          <a class="button primary" href="resume.html">Open Resume</a>
+          <a class="button secondary" href="contact.html">Get In Touch</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
       <div>
-        <div class="brand-name">Arnav Kumar</div>
-        <div class="brand-tag">Reinforcement learning, stochastic systems, quant research</div>
+        <strong>Arnav Kumar</strong>
+        <p>AI product engineering, internal tools, agents, and research-backed systems.</p>
       </div>
-    </div>
-    <nav class="nav">
-      <a href="#research">Research</a>
-      <a href="#papers">Papers</a>
-      <a href="#projects">Work</a>
-      <a href="#repos">Repos</a>
-      <a href="#writing">Writing</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy reveal">
-        <p class="eyebrow">USC M.S. in Artificial Intelligence</p>
-        <h1>Research in reinforcement learning, stochastic control, and market decision systems.</h1>
-        <p class="lede">
-          I am preparing for the Fall 2027 PhD cycle. My work focuses on sequential decision-making under uncertainty,
-          especially in empirical market environments where execution, risk, and constraints matter. I use trading
-          infrastructure, backtests, and working papers to turn experiments into clearer research questions.
-        </p>
-        <div class="hero-actions">
-          <a class="button primary" href="#papers">View Papers</a>
-          <a class="button secondary" href="#cv">View CV</a>
-        </div>
-        <div class="hero-meta">
-          <span>Fall 2027 PhD applicant</span>
-          <span>Quant / RL / stochastic systems</span>
-          <span>SSRN + empirical research workflow</span>
-        </div>
+      <div class="footer-links">
+        <a href="mailto:the.kumar.arnav@gmail.com">Email</a>
+        <a href="https://github.com/unforgettablexD" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/arnav-kumar-016675180" target="_blank" rel="noreferrer">LinkedIn</a>
       </div>
-      <aside class="hero-panel reveal">
-        <div class="panel-card accent">
-          <p class="panel-label">Current research direction</p>
-          <h2>Execution-aware RL and constrained decision-making in market environments</h2>
-          <p>
-            Current work centers on reinforcement learning for sequential financial decisions, constrained policies,
-            and empirical evaluation under realistic execution and risk controls.
-          </p>
-        </div>
-        <div class="panel-grid">
-          <div class="mini-card">
-            <span>Evidence</span>
-            <strong>Working papers</strong>
-          </div>
-          <div class="mini-card">
-            <span>Systems</span>
-            <strong>Private research infrastructure</strong>
-          </div>
-          <div class="mini-card">
-            <span>Public code</span>
-            <strong>Reproducible baselines</strong>
-          </div>
-          <div class="mini-card">
-            <span>Cycle</span>
-            <strong>Fall 2027</strong>
-          </div>
-        </div>
-      </aside>
-    </section>
-
-    <section id="research" class="section reveal">
-      <div class="section-head">
-        <p class="eyebrow">Research</p>
-        <h2>Research summary</h2>
-      </div>
-      <div class="two-col">
-        <div class="copy-block">
-          <p>
-            My research interest is in sequential decision-making under uncertainty, especially when actions are shaped
-            by execution frictions, risk limits, and partial observability.
-          </p>
-          <p>
-            Empirically, I work in market environments because they provide a demanding setting for reinforcement learning,
-            stochastic modeling, and policy evaluation. Methodologically, I am interested in reinforcement learning,
-            stochastic control, empirical asset pricing, and robust experimental design.
-          </p>
-          <p>
-            My aim for doctoral work is to study models and decision procedures that remain credible once realistic
-            constraints are imposed, rather than only under simplified simulations.
-          </p>
-        </div>
-        <div class="quote-card">
-          <p>
-            Current questions include constrained RL evaluation, execution-aware simulation, and the stability of decision rules under regime shifts and risk controls.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="papers" class="section reveal">
-      <div class="section-head">
-        <p class="eyebrow">Papers</p>
-        <h2>Working papers and research notes</h2>
-      </div>
-      <div class="section-intro">
-        <p>
-          SSRN papers and working drafts are the main public record of ongoing research.
-        </p>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <p class="card-kicker">SSRN paper</p>
-          <h3>Proximal Policy Optimization for Intraday Trading of NIFTY Index Call Options: A Deep Reinforcement Learning Study</h3>
-          <p>
-            SSRN working paper, 15 pages, posted December 23, 2025. This paper studies PPO for intraday trading of NIFTY index call options in a deep reinforcement learning setting.
-          </p>
-          <p class="repo-note">SSRN downloads: 62.</p>
-          <a class="card-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5768582" target="_blank" rel="noreferrer">View paper</a>
-        </article>
-
-        <article class="card">
-          <p class="card-kicker">SSRN paper</p>
-          <h3>Cross-Sectional Momentum in Indian Equities: A Reproducible Evaluation on the Nifty-50</h3>
-          <p>
-            SSRN working paper, 8 pages, posted December 18, 2025. A reproducible evaluation of cross-sectional momentum in Indian equities using the Nifty-50 universe.
-          </p>
-          <p class="repo-note">SSRN downloads: 41.</p>
-          <a class="card-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5744965" target="_blank" rel="noreferrer">View paper</a>
-        </article>
-
-        <article class="card">
-          <p class="card-kicker">Research direction</p>
-          <h3>Constrained RL experiments in market environments</h3>
-          <p>
-            Ongoing notes on how constrained and unconstrained methods differ once realistic controls, execution assumptions, and failure cases are documented.
-          </p>
-          <p class="repo-note">Additional drafts and notes available on request.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="section reveal">
-      <div class="section-head">
-        <p class="eyebrow">Selected Work</p>
-        <h2>Research systems and empirical projects</h2>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <p class="card-kicker">System</p>
-          <h3>Private market research infrastructure</h3>
-          <p>
-            Paper-trading, monitoring, guardrails, journaling, and experiment support used as internal research testbeds for market decision systems.
-          </p>
-          <p class="repo-note">Includes private repositories such as banknifty_toolkit and market_news. Details available on request.</p>
-        </article>
-        <article class="card">
-          <p class="card-kicker">Public baseline</p>
-          <h3>nifty-options-rl-trader</h3>
-          <p>
-            A public RL trading framework for NIFTY 50 call options using Gym, Stable-Baselines3, and VectorBT.
-          </p>
-        </article>
-        <article class="card">
-          <p class="card-kicker">Empirical study</p>
-          <h3>nifty50-momentum-backtest</h3>
-          <p>
-            A reproducible backtest studying cross-sectional momentum in Indian equities with transparent assumptions and code-backed results.
-          </p>
-        </article>
-        <article class="card">
-          <p class="card-kicker">ML system</p>
-          <h3>Medium Article Generator</h3>
-          <p>
-            A PyTorch LLM trained from scratch on Medium articles, included here as evidence of end-to-end modeling and engineering ability rather than core research focus.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section id="repos" class="section reveal">
-      <div class="section-head">
-        <p class="eyebrow">GitHub</p>
-        <h2>Selected repositories</h2>
-      </div>
-      <div class="cards repo-cards">
-        <article class="card">
-          <p class="card-kicker">Private work</p>
-          <h3>banknifty_toolkit and market_news</h3>
-          <p>
-            Private repositories supporting paper trading, monitoring, research workflow, and experiment logging.
-          </p>
-          <p class="repo-note">Private repositories available on request.</p>
-        </article>
-        <article class="card">
-          <p class="card-kicker">RL framework</p>
-          <h3>nifty-options-rl-trader</h3>
-          <p>
-            A complete RL trading framework for NIFTY 50 call options with Gym, Stable-Baselines3, and VectorBT.
-          </p>
-          <a class="card-link" href="https://github.com/unforgettablexD/nifty-options-rl-trader" target="_blank" rel="noreferrer">View repo</a>
-        </article>
-        <article class="card">
-          <p class="card-kicker">Research baseline</p>
-          <h3>nifty50-momentum-backtest</h3>
-          <p>
-            A reproducible empirical study of the cross-sectional momentum anomaly on India's Nifty 50 universe.
-          </p>
-          <a class="card-link" href="https://github.com/unforgettablexD/nifty50-momentum-backtest" target="_blank" rel="noreferrer">View repo</a>
-        </article>
-        <article class="card">
-          <p class="card-kicker">LLM / training</p>
-          <h3>GPT2 Medium Article Generator</h3>
-          <p>
-            A PyTorch-based transformer training project with preprocessing, model training, and a Dockerized API.
-          </p>
-          <a class="card-link" href="https://github.com/unforgettablexD/GPT2-LLM-from-scratch-Medium-Article-Generator-" target="_blank" rel="noreferrer">View repo</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="writing" class="section reveal">
-      <div class="section-head">
-        <p class="eyebrow">Selected writing</p>
-        <h2>Supporting technical writing</h2>
-      </div>
-      <div class="section-intro">
-        <p>
-          Writing outside the core quant and RL thread. Included here as supporting evidence of technical reading and exposition.
-        </p>
-      </div>
-      <div class="cards writing-cards">
-        <article class="card">
-          <p class="card-kicker">Technical note</p>
-          <h3>Decoding Tree-Ring Watermarking</h3>
-          <p>
-            A technical write-up on Fourier-space watermarking in diffusion models, image robustness, and detection.
-          </p>
-        </article>
-        <article class="card">
-          <p class="card-kicker">Technical note</p>
-          <h3>Diffusion models and image security</h3>
-          <p>
-            Research-note style writing that demonstrates paper reading, mechanism extraction, and clear explanation.
-          </p>
-        </article>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <span>01</span>
-          <div>
-            <h3>What worked</h3>
-            <p>Keep the signal, model, or constraint that improved outcomes.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <span>02</span>
-          <div>
-            <h3>What failed</h3>
-            <p>Write down the baseline, the failure mode, and the exact reason it failed.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <span>03</span>
-          <div>
-            <h3>What changed</h3>
-            <p>Record the revised assumption, ablation, or constraint that moved the result.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section highlight reveal">
-      <div>
-        <p class="eyebrow">Current questions</p>
-        <h2>Questions I want to study in doctoral work</h2>
-      </div>
-      <p>
-        How should constrained RL policies be evaluated in realistic market environments? What balance between model structure,
-        empirical robustness, and execution-aware simulation leads to credible results? Which decision rules remain stable once
-        frictions, regime shifts, and risk controls are imposed?
-      </p>
-    </section>
-
-    <section id="cv" class="section reveal">
-      <div class="section-head">
-        <p class="eyebrow">CV</p>
-        <h2>Curriculum vitae</h2>
-      </div>
-      <div class="cards single-card-grid">
-        <article class="card">
-          <p>
-            Current CV including research, industry AI work, and SSRN papers.
-          </p>
-          <a class="card-link" href="cv.pdf" target="_blank" rel="noreferrer">View CV</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="section reveal contact">
-      <div class="section-head">
-        <p class="eyebrow">Contact</p>
-        <h2>Contact</h2>
-      </div>
-      <div class="contact-grid">
-        <a href="mailto:kumararn@usc.edu" class="contact-item">kumararn@usc.edu</a>
-        <a href="https://github.com/unforgettablexD" class="contact-item" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/kumar-arnav-016675180/" class="contact-item" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a href="#cv" class="contact-item">CV</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p>Arnav Kumar</p>
-    <p>Reinforcement learning, stochastic control, and empirical market systems.</p>
-  </footer>
+    </footer>
+  </div>
 
   <script src="script.js"></script>
 </body>

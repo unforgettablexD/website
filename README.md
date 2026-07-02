@@ -1,30 +1,51 @@
-# Personal Website
+# Arnav Kumar Portfolio Website
 
-This is a standalone static site for Arnav Kumar's PhD outreach and research identity.
+This repository contains a static multi-page portfolio website for Arnav Kumar. It is designed to work for job applications, PhD outreach, and general professional sharing without requiring a build step.
 
-## What it is
+## What the site covers
 
-- one-page research-focused site
-- designed to work on GitHub Pages
-- intentionally minimal, fast, and easy to update
+- AI product engineering and internal tools
+- agentic systems, LLM workflows, and applied AI builds
+- selected public and sanitized private project case studies
+- research interests and SSRN papers
+- resume and contact information
 
-## What to put here
+## Files
 
-- short bio
-- research focus
-- selected papers
-- selected projects
-- selected GitHub repositories
-- CV link
-- contact links
+- `index.html` for the home page
+- `about.html`, `projects.html`, `research.html`, `resume.html`, `contact.html`
+- project detail pages for individual case studies
+- `styles.css` for shared styling
+- `script.js` for light interaction
+- `assets/me-image.png` for the portrait image
+- `resume.pdf` for the downloadable resume and `cv.pdf` as a compatibility copy
 
-## How to use
+## Local preview
 
-Open `index.html` directly in a browser, or publish the `website/` folder to GitHub Pages.
+Open `index.html` directly in a browser for a quick preview.
 
-## Suggested deployment
+For a local static server, you can also run:
 
-1. Create a GitHub repository for the site.
-2. Push the contents of `website/`.
-3. Enable GitHub Pages on the repository.
-4. Add a custom domain later if you want one.
+```bash
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## GitHub Pages deployment
+
+1. Push the contents of this folder to the target repository.
+2. In GitHub, open repository settings.
+3. Enable GitHub Pages and choose the branch and root folder that contain these static files.
+4. Save the settings and wait for the site to publish.
+
+## Content updates
+
+- Replace `resume.pdf` when you have a newer resume and update `cv.pdf` if you want to keep older links working.
+- Update public repo links if project visibility changes.
+- Add sanitized screenshots or diagrams later if you want stronger visual proof on project pages.
+- Keep private project descriptions high-level and sanitized.
+
+## Safety note
+
+Do not commit secrets, internal credentials, private API keys, private company screenshots, or unsanitized proprietary details.
