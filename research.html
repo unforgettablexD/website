@@ -1,82 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Research interests and papers by Arnav Kumar spanning reinforcement learning, stochastic systems, market decision systems, and empirical evaluation." />
-  <meta property="og:title" content="Research | Arnav Kumar" />
-  <meta property="og:description" content="Research interests, SSRN papers, and methodological themes." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/me-image.png" />
-  <title>Research | Arnav Kumar</title>
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body data-page="research">
-  <div class="site-shell">
-    <header class="site-header">
-      <a class="brand" href="index.html"><span class="brand-mark">AK</span><span><strong>Arnav Kumar</strong><small>AI Product Engineer</small></span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="research.html">Research</a>
-        <a href="resume.html">Resume</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="section reveal">
-        <div class="section-heading">
-          <p class="section-label">Research</p>
-          <h1 class="page-title">Research interests that support how I build.</h1>
-        </div>
-        <div class="two-column">
-          <div class="copy-block">
-            <p>My research interests include reinforcement learning, market decision systems, stochastic systems, and evaluation under realistic constraints. I am especially interested in settings where actions must be judged under friction, uncertainty, and partial observability rather than only in idealized simulations.</p>
-            <p>That lens also shapes how I think about applied AI systems. I care about whether a system can stay useful once the real workflow, edge cases, and operational limits show up.</p>
-          </div>
-          <div class="card">
-            <h3>Areas of focus</h3>
-            <ul class="plain-list">
-              <li>Reinforcement learning</li>
-              <li>Market decision systems</li>
-              <li>Stochastic systems</li>
-              <li>PostgreSQL query optimization with RL</li>
-              <li>Empirical evaluation and reproducibility</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section reveal">
-        <div class="section-heading">
-          <p class="section-label">Papers</p>
-          <h2>SSRN and public research output</h2>
-        </div>
-        <div class="grid grid-2">
-          <article class="card">
-            <p class="meta">SSRN paper</p>
-            <h3>Proximal Policy Optimization for Intraday Trading of NIFTY Index Call Options</h3>
-            <p>Deep reinforcement learning study focused on intraday options decision-making and empirical evaluation.</p>
-            <div class="button-row"><a class="button secondary" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5768582" target="_blank" rel="noreferrer">View paper</a></div>
-          </article>
-          <article class="card">
-            <p class="meta">SSRN paper</p>
-            <h3>Cross-Sectional Momentum in Indian Equities</h3>
-            <p>Reproducible evaluation of the cross-sectional momentum anomaly on the Nifty 50 universe.</p>
-            <div class="button-row"><a class="button secondary" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5744965" target="_blank" rel="noreferrer">View paper</a></div>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div><strong>Arnav Kumar</strong><p>AI product engineering, internal tools, agents, and research-backed systems.</p></div>
-      <div class="footer-links"><a href="mailto:the.kumar.arnav@gmail.com">Email</a><a href="https://github.com/unforgettablexD" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/arnav-kumar-016675180" target="_blank" rel="noreferrer">LinkedIn</a></div>
-    </footer>
-  </div>
-  <script src="script.js"></script>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Research and academic homepage of Arnav Kumar, focusing on reinforcement learning, optimization and quantitative finance.">
+<meta property="og:title" content="Research | Arnav Kumar"><meta property="og:description" content="Research and academic homepage of Arnav Kumar, focusing on reinforcement learning, optimization and quantitative finance."><meta property="og:type" content="website">
+<title>Research | Arnav Kumar</title><link rel="stylesheet" href="styles.css"></head>
+<body><a class="skip-link" href="#main">Skip to content</a>
+<div class="site-wrap">
+<header class="site-header"><a class="site-title" href="index.html">Arnav Kumar<span>Research &amp; engineering</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="nav" type="button">Menu <span aria-hidden="true">☰</span></button><nav id="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="cv.html">CV</a></nav></header>
+<main id="main">
+<header class="page-heading"><p class="eyebrow">Research agenda</p><h1>Learning, decisions, and execution</h1>
+<p class="lead">My central question is how an adaptive agent can make reliable decisions when actions are delayed, uncertain, or subject to changing constraints.</p></header>
+<section class="content-section"><h2>Research directions</h2>
+<div class="prose"><h3>Execution-aware reinforcement learning</h3><p>A policy may choose a feasible action that becomes infeasible before it can be executed. My TwoClock work examines this decision-to-execution gap and how to audit feasibility at both moments. Successor research explores action-dependent execution, pending orders, and adaptive policies.</p>
+<h3>Anytime optimization</h3><p>In multi-agent path finding, search quality matters at every time budget. With Thomy Phan, I developed RABBIT and SPRINT, which explore complementary ways to prioritize improvements when computation time is limited.</p>
+<h3>Learning in financial markets</h3><p>Trading offers a demanding testbed for changing conditions, partial observation, execution costs, and feedback delays. I study empirical robustness and out-of-sample evaluation without assuming a profitable strategy or treating simulated results as evidence of real-market execution quality.</p></div></section>
+<section class="content-section"><div class="section-title"><h2>Selected research</h2><a href="publications.html">All publications →</a></div><article class="research-item"><div class="item-kicker">Submitted manuscript · AISTATS 2027</div><h3>TwoClock: Auditing Decision-to-Execution Feasibility in Constrained Reinforcement Learning</h3><p class="authors">Arnav Kumar, Xiao-Yang Liu</p><p>Audits whether a constrained action remains feasible between policy decision and execution. Distinguishes decision-time failures from execution-time invalidation.</p><div class="item-links"><span class="muted">Manuscript link not publicly available</span></div></article><article class="research-item"><div class="item-kicker">Submitted manuscript · AAMAS 2027</div><h3>Adaptive Anytime Multi-Agent Path Finding Using Bandit-based Region Trees (RABBIT)</h3><p class="authors">Arnav Kumar, Thomy Phan</p><p>A hierarchical, bandit-guided approach to anytime multi-agent path finding, evaluated against competitive search baselines.</p><div class="item-links"><span class="muted">Manuscript link not publicly available</span></div></article><article class="research-item"><div class="item-kicker">Submitted manuscript · AAMAS 2027</div><h3>Adaptive Anytime Multi-Agent Path Finding via Population-based Optimization (SPRINT)</h3><p class="authors">Arnav Kumar, Thomy Phan</p><p>Uses diverse initial solutions and population-based refinement to improve multi-agent path-finding solutions within a time budget.</p><div class="item-links"><span class="muted">Manuscript link not publicly available</span></div></article></section></main>
+<footer class="footer"><span>© 2026 Arnav Kumar</span><div><a href="mailto:kumararn@usc.edu">Email</a> <a href="https://github.com/unforgettablexD" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="https://openreview.net/profile?id=~Kumar_Arnav1" target="_blank" rel="noopener noreferrer">OpenReview</a> <a href="https://www.linkedin.com/in/arnav-kumar-016675180" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></footer>
+</div><script src="script.js" defer></script></body></html>

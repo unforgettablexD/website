@@ -1,51 +1,37 @@
-# Arnav Kumar Portfolio Website
+# Arnav Kumar — Academic Research Website
 
-This repository contains a static multi-page portfolio website for Arnav Kumar. It is designed to work for job applications, PhD outreach, and general professional sharing without requiring a build step.
+A lightweight, static academic homepage focused on reinforcement learning, optimization, and quantitative finance.
 
-## What the site covers
+## Pages
 
-- AI product engineering and internal tools
-- agentic systems, LLM workflows, and applied AI builds
-- selected public and sanitized private project case studies
-- research interests and SSRN papers
-- resume and contact information
+- `index.html` — academic introduction and selected research
+- `research.html` — research agenda
+- `publications.html` — manuscripts, preprints, and published research
+- `projects.html` — selected research software and engineering projects
+- `about.html` — academic background
+- `cv.html` — education and academic CV
+- `contact.html` — contact and research profiles
+- `resume.html` — redirects older resume links to `cv.html`
 
-## Files
-
-- `index.html` for the home page
-- `about.html`, `projects.html`, `research.html`, `resume.html`, `contact.html`
-- project detail pages for individual case studies
-- `styles.css` for shared styling
-- `script.js` for light interaction
-- `assets/me-image.png` for the portrait image
-- `resume.pdf` for the downloadable resume and `cv.pdf` as a compatibility copy
+Existing project detail pages remain available to avoid breaking inbound links; they should be reviewed for stale claims before sharing publicly.
 
 ## Local preview
 
-Open `index.html` directly in a browser for a quick preview.
-
-For a local static server, you can also run:
-
-```bash
-python -m http.server 8000
+```sh
+python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Open http://localhost:8000. No dependency install or build step is needed.
 
-## GitHub Pages deployment
+## GitHub Pages
 
-1. Push the contents of this folder to the target repository.
-2. In GitHub, open repository settings.
-3. Enable GitHub Pages and choose the branch and root folder that contain these static files.
-4. Save the settings and wait for the site to publish.
+The live URL remains https://unforgettablexd.github.io/website/ after merging the branch deployed by GitHub Pages. The published main branch remains unchanged until merge.
 
-## Content updates
+## Maintaining accuracy
 
-- Replace `resume.pdf` when you have a newer resume and update `cv.pdf` if you want to keep older links working.
-- Update public repo links if project visibility changes.
-- Add sanitized screenshots or diagrams later if you want stronger visual proof on project pages.
-- Keep private project descriptions high-level and sanitized.
+- Conference papers under review must be labeled **submitted**, not accepted or published.
+- Keep the downloadable `cv.pdf` synchronized with the latest verified academic CV.
+- Add paper/code links only when public and permission-cleared.
+- Avoid unverifiable performance claims and confidential employer or market data.
+- Check responsive layout, working links, and keyboard navigation before publishing.
 
-## Safety note
-
-Do not commit secrets, internal credentials, private API keys, private company screenshots, or unsanitized proprietary details.
