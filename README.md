@@ -1,37 +1,19 @@
-# Arnav Kumar — Academic Research Website
+# Arnav Kumar — Professional AI Engineering Portfolio
 
-A lightweight, static academic homepage focused on reinforcement learning, optimization, and quantitative finance.
+Production: https://arnav-kumar-ai.vercel.app/
+Production branch: `industry-portfolio`. The `main` branch maintains the separate academic website at https://unforgettablexd.github.io/website/.
 
 ## Pages
-
-- `index.html` — academic introduction and selected research
-- `research.html` — research agenda
-- `publications.html` — manuscripts, preprints, and published research
-- `projects.html` — selected research software and engineering projects
-- `about.html` — academic background
-- `cv.html` — education and academic CV
-- `contact.html` — contact and research profiles
-- `resume.html` — redirects older resume links to `cv.html`
-
-Existing project detail pages remain available to avoid breaking inbound links; they should be reviewed for stale claims before sharing publicly.
+- index.html — professional overview, experience and projects
+- quantlab-showcase.html — 35 quantitative implementations, model comparison, architecture and evaluation
+- confianza-case-study.html — grounded AI and deterministic risk analytics
+- resume.html — professional résumé with browser print/PDF export
+- projects.html, research.html, publications.html, about.html, cv.html — supporting pages
 
 ## Local preview
+Run `python3 -m http.server 8000` in the repository root and open http://localhost:8000.
 
-```sh
-python3 -m http.server 8000
-```
+## Release checks
+Verify all nine sitemap URLs, canonical tags, external links, keyboard navigation, mobile layout, theme switching, print layout, model search and comparison, formula rendering and analytics. Google indexing is independent of deployment readiness.
 
-Open http://localhost:8000. No dependency install or build step is needed.
-
-## GitHub Pages
-
-The live URL remains https://unforgettablexd.github.io/website/ after merging the branch deployed by GitHub Pages. The published main branch remains unchanged until merge.
-
-## Maintaining accuracy
-
-- Conference papers under review must be labeled **submitted**, not accepted or published.
-- Keep the downloadable `cv.pdf` synchronized with the latest verified academic CV.
-- Add paper/code links only when public and permission-cleared.
-- Avoid unverifiable performance claims and confidential employer or market data.
-- Check responsive layout, working links, and keyboard navigation before publishing.
-
+Keep manuscript status, collaborative attribution and reported research metrics accurate. Do not publish confidential information or imply a verified trading edge.
