@@ -1,0 +1,56 @@
+/* Homepage only: independent editorial columns, consistent reading rhythm. */
+@media screen {
+.portfolio-home .hero-intro{grid-template-columns:minmax(0,1fr) minmax(180px,260px);gap:clamp(24px,5vw,76px);align-items:center}
+.portfolio-home .hero-copy>p:not(.role){max-width:90ch}
+.portfolio-home .hero-portrait{max-width:260px;justify-self:end}
+.portfolio-home .home-hero{padding-block:30px 24px}
+.portfolio-home .home-editorial{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 32px;align-items:stretch}
+.portfolio-home .editorial-column{min-width:0}
+.portfolio-home .editorial-right{border-left:1px solid var(--line);padding-left:32px}
+.portfolio-home .editorial-column>section{min-width:0;padding:24px 0}
+.portfolio-home .editorial-column>section+section{border-top:1px solid var(--rule)}
+.portfolio-home .heading{margin:0 0 16px;max-width:none}
+.portfolio-home .heading h2{margin:5px 0 8px;line-height:1.15;font-size:clamp(1.7rem,2.4vw,2.5rem)}
+.portfolio-home .heading p{margin:0 0 12px;line-height:1.5}
+.portfolio-home .project-directory-actions{margin:12px 0 0;gap:10px 16px}
+.portfolio-home .experience,.portfolio-home .featured,.portfolio-home #research .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.portfolio-home .career,.portfolio-home .featured .card,.portfolio-home .industry-feature{display:block;padding:15px 0;margin:0;min-width:0;border-top:1px solid var(--line)}
+.portfolio-home .career .label{display:block;float:none;margin:0;padding:0}
+.portfolio-home .card h3{margin:5px 0;line-height:1.25;font-size:1.35rem}
+.portfolio-home .career p,.portfolio-home .card p,.portfolio-home .scan-list{margin:5px 0 8px;max-width:none}
+.portfolio-home .career .career-role{margin:3px 0 5px}
+.portfolio-home .featured .card .product-preview{width:100%;max-width:none;margin:10px 0}
+.portfolio-home .featured .product-preview img{width:100%;aspect-ratio:16/10;object-fit:contain}
+.portfolio-home .project-visual{width:fit-content;max-width:100%;padding:8px 12px;margin:10px 0}
+.portfolio-home .project-visual .flow{display:flex;flex-wrap:wrap;gap:4px 8px}
+.portfolio-home .project-visual .flow span{flex:0 1 auto;min-width:0;padding:2px 0;text-align:left}
+.portfolio-home .metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px 0;margin:8px 0}
+.portfolio-home .featured .card .metrics{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none}
+.portfolio-home .metrics div{min-width:0;overflow-wrap:normal}
+.portfolio-home .metrics strong{font-size:clamp(1.05rem,1.6vw,1.5rem)}
+.portfolio-home .card .actions{margin:10px 0 0;gap:8px 14px}
+.portfolio-home .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.portfolio-home .home-bottom{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:32px;border-top:1px solid var(--rule);padding:24px 0}
+.portfolio-home .home-bottom>section{min-width:0}
+.portfolio-home .home-bottom #contact{border-left:1px solid var(--line);padding-left:32px}
+.portfolio-home .contribution-figure{margin:12px 0;max-width:100%}
+.portfolio-home .contribution-figure>a{width:100%}
+.portfolio-home .contribution-figure img{width:100%;height:auto;max-width:100%;padding:8px}
+.portfolio-home .home-bottom .actions{margin-top:12px;gap:8px 14px}
+@media(max-width:900px){
+.portfolio-home .home-editorial,.portfolio-home .home-bottom{grid-template-columns:minmax(0,1fr);gap:0}
+.portfolio-home .editorial-right,.portfolio-home .home-bottom #contact{border-left:0;padding-left:0}
+.portfolio-home .editorial-right>section:first-child,.portfolio-home .home-bottom #contact{border-top:1px solid var(--rule)}
+.portfolio-home .home-bottom #contact{margin-top:24px;padding-top:24px}
+}
+@media(max-width:600px){
+.portfolio-home .hero-intro{grid-template-columns:minmax(0,1fr) 100px;gap:12px;align-items:start}
+.portfolio-home .hero-portrait{max-width:100px}
+.portfolio-home .hero-copy h1{font-size:clamp(2rem,7vw,3rem)}
+.portfolio-home .featured .card .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.portfolio-home .skills-grid{grid-template-columns:minmax(0,1fr)}
+.portfolio-home .contribution-figure>a{width:680px;max-width:none}
+.portfolio-home .contribution-figure img{width:680px;max-width:none}
+}
+@media(max-width:390px){.portfolio-home .hero-intro{grid-template-columns:minmax(0,1fr)}.portfolio-home .hero-portrait{grid-row:1;justify-self:start}}
+}
