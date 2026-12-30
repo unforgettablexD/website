@@ -54,3 +54,18 @@
 }
 @media(max-width:390px){.portfolio-home .hero-intro{grid-template-columns:minmax(0,1fr)}.portfolio-home .hero-portrait{grid-row:1;justify-self:start}}
 }
+
+@media screen {
+.portfolio-home .wrap{max-width:1920px;padding-inline:clamp(16px,3.5vw,72px)}
+.portfolio-home .hero-intro{grid-template-columns:minmax(0,1fr) minmax(160px,23%);gap:clamp(20px,4vw,64px)}
+.portfolio-home .hero-copy>p:not(.role){max-width:85ch}
+.portfolio-home .hero-portrait{justify-self:center}
+.portfolio-home .editorial-column>section{overflow-wrap:break-word}
+.portfolio-home .home-editorial{gap:0 clamp(20px,2.5vw,40px)}
+.portfolio-home .editorial-right{padding-left:clamp(20px,2.5vw,40px)}
+.portfolio-home .nav nav{gap:clamp(10px,1.5vw,24px)}
+@media(min-width:1600px){.portfolio-home .hero-copy>p:not(.role){font-size:1.18rem}.portfolio-home .card p,.portfolio-home .scan-list{font-size:1rem}}
+@media(max-width:1100px){.portfolio-home .home-editorial{grid-template-columns:minmax(0,1fr)}.portfolio-home .editorial-column{display:contents}.portfolio-home #experience{order:1}.portfolio-home #work{order:2}.portfolio-home #research{order:3}.portfolio-home #skills{order:4}.portfolio-home .editorial-column>section{border-top:1px solid var(--rule);padding:24px 0}.portfolio-home .editorial-column>section:first-child{border-top:1px solid var(--rule)}.portfolio-home .editorial-right{border:0;padding:0}.portfolio-home .featured{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media(max-width:720px){.portfolio-home .featured{grid-template-columns:minmax(0,1fr);gap:0}.portfolio-home .nav{align-items:flex-start;flex-direction:column;gap:10px}.portfolio-home .nav nav{gap:4px 14px}.portfolio-home .nav nav a,.portfolio-home .theme-toggle{min-height:44px;display:inline-flex;align-items:center}.portfolio-home .hero-intro{grid-template-columns:minmax(0,1fr) 100px;gap:12px}.portfolio-home .hero-portrait{max-width:100px}.portfolio-home .actions a{min-height:44px}.portfolio-home .highlights strong{font-size:clamp(1.35rem,6vw,2rem)}}
+@media(max-width:420px){.portfolio-home .hero-intro{grid-template-columns:minmax(0,1fr)}.portfolio-home .hero-portrait{grid-row:1;justify-self:start}.portfolio-home .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+}
