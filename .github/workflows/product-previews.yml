@@ -1,0 +1,95 @@
+name: Refresh public product screenshots
+on:
+  push:
+    branches: [recruiter-first-editorial, industry-portfolio]
+    paths: ['.github/workflows/product-previews.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '23 11 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: product-previews-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  capture:
+    if: github.ref_name == 'recruiter-first-editorial' || github.ref_name == 'industry-portfolio'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install browser
+        run: |
+          python3.12 -m venv /tmp/portfolio-capture
+          /tmp/portfolio-capture/bin/python -m pip install --only-binary=:all: playwright==1.51.0 Pillow==11.1.0
+          /tmp/portfolio-capture/bin/python -m playwright install --with-deps chromium
+      - name: Capture public homepages
+        shell: bash
+        run: |
+          /tmp/portfolio-capture/bin/python - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlparse
+          from io import BytesIO
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+          out = Path('assets/product-previews')
+          out.mkdir(parents=True, exist_ok=True)
+          sites = [
+              ('confianza', 'https://confnza.com/', {'confnza.com','www.confnza.com'}),
+              ('quantlab', 'https://quantlab-research-eight.vercel.app/', {'quantlab-research-eight.vercel.app'})
+          ]
+          failures = []
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for name, url, hosts in sites:
+                  ctx = browser.new_context(viewport={'width':1440,'height':900}, device_scale_factor=1, color_scheme='light', accept_downloads=False)
+                  try:
+                      page = ctx.new_page()
+                      response = page.goto(url, wait_until='domcontentloaded', timeout=60000)
+                      if not response or response.status >= 400:
+                          raise RuntimeError('HTTP failure')
+                      page.wait_for_timeout(5000)
+                      page.evaluate("document.fonts.ready")
+                      final = urlparse(page.url)
+                      if final.scheme != 'https' or final.hostname not in hosts:
+                          raise RuntimeError('Unexpected redirect')
+                      title = page.title().lower()
+                      text = page.locator('body').inner_text(timeout=10000).strip().lower()
+                      blocked = ['verify you are human','checking your browser','security checkpoint','access denied','deployment not found','application error','internal server error','authentication required']
+                      if len(text) < 80 or any(x in title or x in text[:1000] for x in blocked):
+                          raise RuntimeError('Unusable page')
+                      if page.locator('input[type=password]').count():
+                          raise RuntimeError('Authentication screen')
+                      data = page.screenshot(type='png', animations='disabled', timeout=15000)
+                      image = Image.open(BytesIO(data)).convert('RGB')
+                      if max(hi-lo for lo,hi in image.getextrema()) < 20:
+                          raise RuntimeError('Blank screenshot')
+                      target = out / (name + '.webp')
+                      tmp = target.with_suffix('.tmp')
+                      image.save(tmp, format='WEBP', quality=84)
+                      tmp.replace(target)
+                      print(name + ': captured')
+                  except Exception as e:
+                      failures.append(name)
+                      print(name + ': retained prior screenshot; ' + str(e))
+                  finally:
+                      ctx.close()
+              browser.close()
+          if failures:
+              print('::warning::Capture unsuccessful for ' + ', '.join(failures))
+          if len(failures) == len(sites):
+              raise SystemExit(1)
+          PY
+      - name: Commit refreshed images only
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -d assets/product-previews ]; then
+            git add assets/product-previews/*.webp 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -m "Refresh public product screenshots"
+              git pull --rebase origin "$GITHUB_REF_NAME"
+              git push origin "HEAD:$GITHUB_REF_NAME"
+            fi
+          fi
