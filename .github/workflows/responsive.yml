@@ -1,0 +1,48 @@
+name: Responsive portfolio checks
+on:
+  push:
+    branches: [industry-portfolio]
+    paths: ['**.html', '**.css', '.github/workflows/responsive.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  responsive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3.12 -m venv /tmp/responsive
+          /tmp/responsive/bin/pip install playwright==1.51.0
+          /tmp/responsive/bin/python -m playwright install --with-deps chromium firefox webkit
+      - name: Check responsive layouts
+        run: |
+          python3 -m http.server 8765 >/tmp/portfolio-http.log 2>&1 &
+          /tmp/responsive/bin/python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          pages=['index.html','experience.html','projects.html','research.html','skills.html','resume.html','about.html','cv.html','publications.html','quantlab-showcase.html','confianza-case-study.html']
+          sizes=[(320,568),(390,844),(768,1024),(1024,768),(1080,1920),(1280,720),(1440,900),(1920,1080),(3440,1440),(3840,2160)]
+          failures=[]
+          with sync_playwright() as p:
+              for engine in [p.chromium,p.firefox,p.webkit]:
+                  browser=engine.launch()
+                  for w,h in sizes:
+                      page=browser.new_page(viewport={'width':w,'height':h})
+                      for path in pages:
+                          try:
+                              response=page.goto('http://localhost:8765/'+path,wait_until='domcontentloaded',timeout=15000)
+                              if not response or response.status!=200: raise Exception('HTTP failure')
+                              for theme in ['light','dark']:
+                                  page.evaluate("(t)=>document.documentElement.dataset.theme=t",theme)
+                                  overflow=page.evaluate("document.documentElement.scrollWidth-innerWidth")
+                                  if overflow>2: failures.append(f'{engine.name} {w}x{h} {path} {theme}: overflow {overflow}px')
+                              if not page.locator('h1').count(): failures.append(f'{path}: missing h1')
+                          except Exception as e: failures.append(f'{engine.name} {w} {path}: {e}')
+                      page.close()
+                  browser.close()
+          print('\n'.join(failures) or 'All 660 layout checks passed')
+          if failures: raise SystemExit(1)
+          PY
