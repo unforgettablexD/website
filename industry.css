@@ -187,3 +187,9 @@ h1,h2,h3,.brand,.site-title,.highlights strong{font-family:Georgia,'Times New Ro
 .project-list .item-links a{max-width:100%;white-space:normal}
 .nav nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:5px}
 }
+
+@media screen {
+.home-editorial>#github-activity{grid-column:1/-1;border-top:1px solid var(--rule)}
+.commit-list{list-style:none;padding:0;margin:10px 0 18px}.commit-list li{display:grid;grid-template-columns:minmax(120px,25%) minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}.commit-list small,.commit-list time{font-size:.76rem;color:var(--muted);overflow-wrap:anywhere}.commit-list a{font-size:.92rem;overflow-wrap:anywhere}.experience-detail .resume-entry-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px}.experience-detail .resume-entry-head span{font-size:.82rem;color:var(--muted)}.experience-detail ul{padding-left:1.2em}.experience-detail .resume-role{color:var(--accent)}
+@media(max-width:640px){.commit-list li{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}.commit-list a{grid-row:2;grid-column:1/-1}.commit-list time{grid-column:2;grid-row:1}}
+}
