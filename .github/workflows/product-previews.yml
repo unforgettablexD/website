@@ -14,18 +14,19 @@ concurrency:
 jobs:
   capture:
     if: github.ref_name == 'recruiter-first-editorial' || github.ref_name == 'industry-portfolio'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Install browser
         run: |
-          python -m pip install playwright==1.51.0 Pillow==11.1.0
-          python -m playwright install --with-deps chromium
+          python3.12 -m venv /tmp/portfolio-capture
+          /tmp/portfolio-capture/bin/python -m pip install --only-binary=:all: playwright==1.51.0 Pillow==11.1.0
+          /tmp/portfolio-capture/bin/python -m playwright install --with-deps chromium
       - name: Capture public homepages
         shell: bash
         run: |
-          python - <<'PY'
+          /tmp/portfolio-capture/bin/python - <<'PY'
           from pathlib import Path
           from urllib.parse import urlparse
           from io import BytesIO
