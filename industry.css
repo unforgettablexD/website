@@ -135,3 +135,21 @@ h1,h2,h3,.brand,.site-title,.highlights strong{font-family:Georgia,'Times New Ro
 @media(max-width:720px){.hero-intro{grid-template-columns:minmax(0,1fr) 105px;gap:14px;align-items:start}.home-hero h1{font-size:clamp(2.2rem,8vw,3.2rem)}.hero-portrait{margin-top:15px}.hero-copy>p:not(.role){font-size:.95rem}.highlights strong{font-size:1.9rem}.home-editorial>section{padding:22px 0}}
 @media(max-width:390px){.hero-intro{grid-template-columns:1fr}.hero-portrait{grid-row:1;width:95px;justify-self:start;margin-top:0}}
 }
+
+/* Product captures: local, lazy-loaded images, original diagrams retained as fallback. */
+@media screen {
+.product-preview{margin:18px 0 22px;min-width:0;max-width:1080px}
+.product-preview[hidden]{display:none!important}
+.product-preview>a{display:block;line-height:0}
+.product-preview img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:contain;background:var(--surface);border:1px solid var(--line);border-radius:3px}
+.product-preview figcaption{color:var(--muted);font-size:.78rem;line-height:1.5;margin-top:7px}
+.featured .card .product-preview{grid-column:2;grid-row:1/span 3;margin:0}
+.featured .card:has(.product-preview:not([hidden])) .project-visual{grid-column:2;grid-row:auto}
+.home-editorial .featured .card .product-preview{margin:12px 0}
+.ql-showcase .ql-stat,.ql-showcase .ql-flow div,.ql-showcase .ql-lab-link,.ql-showcase .ql-route-groups details,.ql-showcase .system-explorer details{border-radius:2px;box-shadow:none;background:transparent}
+.ql-showcase .model-family .model-detail{border-radius:2px;background:transparent}
+.ql-showcase .model-family .model-detail>summary{overflow-wrap:normal}
+.ql-showcase .model-detail-body .registry-spec{border-radius:2px}
+.ql-showcase .ql-badges span,.ql-showcase .ql-toc a{border-radius:2px}
+@media(max-width:1179px){.featured .card .product-preview{grid-column:1/-1;grid-row:auto;margin:12px 0}}
+}
