@@ -35,6 +35,14 @@ jobs:
                           try:
                               response=page.goto('http://localhost:8765/'+path,wait_until='domcontentloaded',timeout=15000)
                               if not response or response.status!=200: raise Exception('HTTP failure')
+                              if path=='index.html':
+                                  assert page.locator('#experience article.career').count()==8, 'Career content missing'
+                                  assert page.locator('#work figure.product-preview').count()==2, 'Product previews missing'
+                                  assert page.locator('#work article').count()>=3, 'Featured work missing'
+                                  for selector in ['#experience article.career','#work article','#research article','#skills article']:
+                                      assert page.locator(selector).first.is_visible(), f'Hidden content: {selector}'
+                                  for selector in ['#experience a[href="experience.html"]','#work a[href="projects.html"]']:
+                                      assert page.locator(selector).first.is_visible(), f'Missing directory link: {selector}'
                               for theme in ['light','dark']:
                                   page.evaluate("(t)=>document.documentElement.dataset.theme=t",theme)
                                   overflow=page.evaluate("document.documentElement.scrollWidth-innerWidth")
