@@ -198,3 +198,17 @@ h1,h2,h3,.brand,.site-title,.highlights strong{font-family:Georgia,'Times New Ro
 .contribution-figure{margin:16px 0;max-width:100%;overflow-x:auto}.contribution-figure>a{display:block;width:fit-content;max-width:100%}.contribution-figure img{display:block;width:828px;max-width:100%;height:auto;background:#fff;border:1px solid var(--line);padding:12px;border-radius:4px}.contribution-figure figcaption{font-size:.78rem;color:var(--muted);margin-top:8px}.contribution-legend{display:inline-flex;gap:3px;vertical-align:middle;margin:0 5px}.contribution-legend i{width:11px;height:11px;border-radius:2px;background:#ebedf0}.contribution-legend i:nth-child(2){background:#9be9a8}.contribution-legend i:nth-child(3){background:#40c463}.contribution-legend i:nth-child(4){background:#30a14e}.contribution-legend i:nth-child(5){background:#216e39}
 @media(max-width:640px){.contribution-figure>a{max-width:none}.contribution-figure img{max-width:none;width:720px}}
 }
+
+@media screen {
+.site-wrap,.site-shell,.wrap{max-width:1920px}
+.site-wrap main,.site-shell main{min-width:0}
+.content-section,.research-item,.project-list article,.case-detail,.resume-entry{min-width:0}
+.content-section p,.research-item p,.project-list article p{max-width:90ch}
+.content-section a,.research-item a,.project-list article a,.resume-entry a{overflow-wrap:anywhere}
+.resume-sheet{max-width:1050px}
+.nav nav,.site-header nav{min-width:0;flex-wrap:wrap}
+pre{max-width:100%;overflow:auto}table{max-width:100%}
+@media(max-width:1100px){.nav,.site-header{flex-wrap:wrap;gap:12px}.nav nav,.site-header nav{gap:10px 18px}}
+@media(max-width:720px){.site-wrap,.site-shell,.wrap{padding-inline:clamp(14px,4vw,20px)}.nav,.site-header{align-items:flex-start;flex-direction:column}.nav nav a,.site-header nav a,.theme-toggle{min-height:44px;display:inline-flex;align-items:center}.resume-entry-head{display:block}.resume-entry-head span{white-space:normal}.actions a,.item-links a{min-height:44px;display:inline-flex;align-items:center}.case-study .case-nav{gap:8px 12px}.page-heading h1,.case-hero h1{font-size:clamp(2rem,8vw,3rem);overflow-wrap:break-word}.content-section{padding-block:24px}.section-title{display:block}.research-item h3,.project-list h3{overflow-wrap:break-word}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+}
